@@ -21,6 +21,6 @@
 
 <div align="center">
 
-[LinkedIn](https://linkedin.com/in/ismail-bahloul) · [i.bahloul01@gmail.com](mailto:i.bahloul01@gmail.com)
+[LinkedIn](https://linkedin.com/in/ismail-bahloul) · [ismail@ismailbahloul.com](mailto:ismail@ismailbahloul.com)
 
 </div>
